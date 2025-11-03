@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    height: 300vh; /* enough space to scroll */
+    overflow-x: hidden;
+    color: hsl(0, 0%, 100%);
+    font-family: Arial, sans-serif;
+}
+
+canvas.webgl {
+    position: fixed;
+    top: 0;
+    left: 0;
+    outline: none;
+    z-index: -1;
+}
+
+.section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    pointer-events: none; /* lets mouse move freely for 3D scene */
+}
+
+.section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section p {
+    max-width: 600px;
+    line-height: 1.6;
+    opacity: 0.8;
+}
